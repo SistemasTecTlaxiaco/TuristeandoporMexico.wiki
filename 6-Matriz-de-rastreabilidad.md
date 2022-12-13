@@ -192,7 +192,7 @@ href="file:///C:/Users/elisa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Signature"/>
   <w:LsdException Locked="false" Priority="1" SemiHidden="true"
-   Name="Default Paragraph Font"/>
+   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Body Text"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
@@ -649,7 +649,7 @@ href="file:///C:/Users/elisa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+	mso-font-signature:3 0 0 0 1 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
@@ -657,24 +657,28 @@ href="file:///C:/Users/elisa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-469750017 -1073732485 9 0 511 0;}
-@font-face
-	{font-family:Tahoma;
-	panose-1:2 11 6 4 3 5 4 4 2 4;
-	mso-font-charset:0;
-	mso-generic-font-family:swiss;
-	mso-font-pitch:variable;
-	mso-font-signature:-520081665 -1073717157 41 0 66047 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-parent:"";
-	margin:0in;
-	mso-pagination:none;
-	text-autospace:none;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:107%;
+	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
 	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:ES-MX;
 	mso-fareast-language:EN-US;}
 .MsoChpDefault
 	{mso-style-type:export-only;
@@ -693,9 +697,6 @@ href="file:///C:/Users/elisa/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	{mso-style-type:export-only;
 	margin-bottom:8.0pt;
 	line-height:107%;}
- /* Page Definitions */
- @page
-	{mso-endnote-position:end-of-section;}
 @page WordSection1
 	{size:8.5in 11.0in;
 	margin:70.85pt 85.05pt 70.85pt 85.05pt;
@@ -744,8 +745,7 @@ table.MsoTableGrid
 	mso-border-insideh:.5pt solid windowtext;
 	mso-border-insidev:.5pt solid windowtext;
 	mso-para-margin:0in;
-	mso-pagination:none;
-	text-autospace:none;
+	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
@@ -754,23 +754,32 @@ table.MsoTableGrid
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;}
 </style>
 <![endif]-->
 </head>
 
-<body lang=ES style='tab-interval:.5in;word-wrap:break-word'>
+<body lang=ES style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
 
 
-REQUISITO | DESCRIPCIÓN | TIPO | ESTADO   ACTUAL | COMPLETADO | OBJETIVO | VALIDACIÓN
+Requisito | Descripción | Tipo | Estado actual | Completado | Objetivo | Validación
 -- | -- | -- | -- | -- | -- | --
-RF_01 | Alta de usuario | Funcional | En proceso.. | A realizar | Dar de alta a un usuario | Validación  pendiente
-RF_02 | Actualizar datos del usuario | Funcional | En proceso | A realizar | Mantener   actualizada la información de los usuarios | Validación   pendiente
-RF_03 |   |   |   |   |   |  
-RF_04 |   |   |   |   |   |  
+RF_01 | Alta de usuario | Funcional | En programación | A realizar | Dar de alta a un usuario | Validado
+RF_02 | Actualizar datos del usuario | Funcional | En proceso.. | A realizar | Mantener actualizada la información de los usuarios | Validación  pendiente
+RF_03 | Buscar usuario | Funcional | En proceso.. | A realizar | Realizar búsqueda de usuario | Validación  pendiente
+RF_04 | Alta de servicios | Funcional | En proceso.. | A realizar | Registrar un nuevo servicio | Validación  pendiente
+RF_05 | Actualizar servicios | Funcional | En proceso.. | A realizar | Mantener actualizados los precios o datos del servicio ofrecido | Validación  pendiente
+RF_06 | Eliminar servicios | Funcional | En proceso.. | A realizar | Dejar de ofrecer el servicio en el sistema | Validación  pendiente
+RF_07 | Baja de usuarios | Funcional | En proceso.. | A realizar | Eliminar la cuenta de un usuario | Validación  pendiente
+RF_08 | Baja de asociados | Funcional | En proceso.. | A realizar | Dar de baja un usuario tipo asociado | Validación  pendiente
+RF_09 | Hacer reservaciones | Funcional | En proceso.. | A realizar | Realizar una o varias reservaciones | Validación  pendiente
+RF_10 | Modificar reservaciones | Funcional | En proceso.. | A realizar | Realizar cambios en la reservación | Validación  pendiente
+RF_11 | Cancelar reservaciones | Funcional | En proceso.. | A realizar | Cancelar reservación | Validación  pendiente
+RF_12 | Confirmación | Funcional | En proceso.. | A realizar | Enviar mensaje de que la reserva se realizo con éxito | Validación  pendiente
+RF_13 | Pago de servicio | Funcional | En proceso.. | A realizar | Pagar servicio | Validación  pendiente
+RF_14 | Obtención de criptomonedas | Funcional | En proceso.. | A realizar | Obtener y guardar criptomonedas | Validación  pendiente
 
 
 
@@ -778,3 +787,4 @@ RF_04 |   |   |   |   |   |  
 </body>
 
 </html>
+
